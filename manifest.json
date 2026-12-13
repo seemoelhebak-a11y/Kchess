@@ -1,25 +1,17 @@
 {
   "name": "Kchess",
   "short_name": "Kchess",
-  "description": "Pro Chess Analysis, Elo Engine (100-3000), PGN Game Review & Lichess Puzzle Themes",
-  "start_url": "./",
+  "description": "Chess analysis, Elo matches, puzzles and PGN game review",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
+  "orientation": "portrait",
   "background_color": "#09090b",
   "theme_color": "#09090b",
+  "lang": "ar",
+  "dir": "auto",
   "icons": [
-    {
-      "src": "./icon.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "./icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
